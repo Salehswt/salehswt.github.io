@@ -4,6 +4,7 @@ title: "Analysis of a fileless NemesIIS backdoor"
 date: 2026-12-20
 ---
 
+
 Since the world got hit with lots of CVEs and AI attacking everything facing the internet, I decided to set up a honeypot to see how fast I'd get hit. It amazed me: within minutes I got massive attacks and scans. But what got my attention the most was one request for NemesIIS (CVE-2026-142748), because it was not just checking my honeypot. The body contained a full backdoor as text, built to load straight into memory, not onto the disk. I pulled the backdoor out of the request and decompiled it. It has 16 commands. It can run commands, read and write files, get SYSTEM privileges, dump local password hashes and stored service passwords, take Kerberos tickets, and open a tunnel into the internal network.
 
 It started with a scan of the honeypot. The scan came from 79.124.58[.]134 on 19 December at 13:22 UTC, a different IP than the attacker, but in the same network range.
