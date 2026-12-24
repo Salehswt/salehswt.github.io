@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<defs>
+<radialGradient id="bg" cx="50%" cy="50%" r="72%"><stop offset="0" stop-color="#1a1030"/><stop offset="1" stop-color="#05040b"/></radialGradient>
+<radialGradient id="core" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#f5d0fe"/><stop offset="1" stop-color="#c084fc"/></radialGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0 H0 V32" fill="none" stroke="#a855f7" stroke-width="1" opacity="0.11"/></pattern>
+<filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<clipPath id="eye"><path d="M52 256 C138 146 374 146 460 256 C374 366 138 366 52 256 Z"/></clipPath>
+<clipPath id="card"><rect width="512" height="512" rx="112"/></clipPath>
+</defs>
+<g clip-path="url(#card)">
+<rect width="512" height="512" fill="url(#bg)"/><rect width="512" height="512" fill="url(#grid)"/>
+<g fill="none" stroke="#a855f7" stroke-width="5" opacity="0.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M52 256 H20 M460 256 H492"/>
+<path d="M92 116 H148 L176 144"/><path d="M420 396 H364 L336 368"/>
+<path d="M420 116 H388 L362 142"/><path d="M92 396 H124 L150 370"/>
+<path d="M256 92 V54 M256 420 V458"/>
+</g>
+<g fill="#c084fc" opacity="0.9"><circle cx="92" cy="116" r="7"/><circle cx="420" cy="396" r="7"/><circle cx="420" cy="116" r="7"/><circle cx="92" cy="396" r="7"/><circle cx="256" cy="54" r="6"/><circle cx="256" cy="458" r="6"/></g>
+<path d="M60 263 C146 153 382 153 468 263 C382 373 146 373 60 263 Z" fill="none" stroke="#22d3ee" stroke-width="6" opacity="0.7"/>
+<path d="M52 256 C138 146 374 146 460 256 C374 366 138 366 52 256 Z" fill="#07050f"/>
+<g clip-path="url(#eye)">
+<g filter="url(#glow)">
+<circle cx="256" cy="256" r="102" fill="none" stroke="#a855f7" stroke-width="11" stroke-dasharray="124 36"/>
+<circle cx="256" cy="256" r="76" fill="none" stroke="#22d3ee" stroke-width="6" stroke-dasharray="5 12"/>
+<path d="M256 140 V184 M256 328 V372 M140 256 H184 M328 256 H372" stroke="#c084fc" stroke-width="10" stroke-linecap="square"/>
+<polygon points="256,208 298,232 298,280 256,304 214,280 214,232" fill="none" stroke="#a855f7" stroke-width="9" stroke-linejoin="round"/>
+<path d="M256 208 V226 M298 280 L283 271 M214 280 L229 271" stroke="#c084fc" stroke-width="7" stroke-linecap="round"/>
+<circle cx="256" cy="256" r="17" fill="url(#core)"/>
+</g>
+</g>
+<path d="M52 256 C138 146 374 146 460 256 C374 366 138 366 52 256 Z" fill="none" stroke="#a855f7" stroke-width="13" stroke-linejoin="round" filter="url(#glow)"/>
+<path d="M52 256 C138 146 374 146 460 256" fill="none" stroke="#e9d5ff" stroke-width="4" opacity="0.8"/>
+<g stroke="#d8b4fe" stroke-width="3" opacity="0.3"><path d="M0 210 H512 M0 304 H512"/></g>
+</g>
+</svg>
